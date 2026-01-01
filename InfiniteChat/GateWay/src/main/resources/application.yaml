@@ -7,7 +7,7 @@ spring:
   cloud:
     nacos:
       discovery:
-        server-addr: 118.25.77.201:18375
+        server-addr: 127.0.0.1:18375
     gateway:
       httpclient:
         connect-timeout: 60000 # 连接超时时间，单位毫秒
